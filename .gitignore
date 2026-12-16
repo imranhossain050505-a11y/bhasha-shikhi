@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.parcel-cache/
+*.log
+.DS_Store
+.env
+.env.*
+*.keystore
+*.jks
+android/local.properties
+
+# IDE files
+.idea/
+android/.idea/
+*.iml

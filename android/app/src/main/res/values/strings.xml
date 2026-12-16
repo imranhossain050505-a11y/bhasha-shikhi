@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bhasha Shikhi</string>
+    <string name="title_activity_main">Bhasha Shikhi</string>
+    <string name="package_name">com.yasra.bhashashikhi</string>
+    <string name="custom_url_scheme">com.yasra.bhashashikhi</string>
+</resources>

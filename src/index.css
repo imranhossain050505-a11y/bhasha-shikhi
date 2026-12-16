@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 4%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 4%;
+    --primary: 158 100% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 345 100% 92%;
+    --secondary-foreground: 0 0% 4%;
+    --muted: 150 20% 95%;
+    --muted-foreground: 160 8% 35%;
+    --accent: 345 100% 92%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 75% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 12% 86%;
+    --input: 150 12% 80%;
+    --ring: 158 100% 33%;
+    --radius: 0.9rem;
+  }
+
+  .dark {
+    --background: 154 67% 5%;
+    --foreground: 150 20% 96%;
+    --card: 156 45% 9%;
+    --card-foreground: 150 20% 96%;
+    --popover: 156 45% 9%;
+    --popover-foreground: 150 20% 96%;
+    --primary: 158 85% 42%;
+    --primary-foreground: 154 67% 5%;
+    --secondary: 345 55% 26%;
+    --secondary-foreground: 345 100% 94%;
+    --muted: 156 35% 13%;
+    --muted-foreground: 150 12% 68%;
+    --accent: 345 55% 26%;
+    --accent-foreground: 345 100% 94%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 156 30% 18%;
+    --input: 156 30% 24%;
+    --ring: 158 85% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html,body{font-family:"Hind Siliguri","Schibsted Grotesk",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body{overscroll-behavior-y:none}
+.font-head{font-family:"Schibsted Grotesk","Hind Siliguri",system-ui,sans-serif}
+.t-ar{font-family:"Noto Naskh Arabic","Hind Siliguri",serif}
+.t-ko{font-family:"Noto Sans KR","Hind Siliguri",sans-serif}
+.no-bar::-webkit-scrollbar{display:none}.no-bar{scrollbar-width:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

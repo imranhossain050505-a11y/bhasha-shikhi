@@ -1,0 +1,13 @@
+{
+  "appId": "com.yasra.bhashashikhi",
+  "appName": "ভাষা শিখি",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "errorPath": "webview-update.html"
+  },
+  "android": {
+    "minWebViewVersion": 84,
+    "allowMixedContent": false
+  }
+}
