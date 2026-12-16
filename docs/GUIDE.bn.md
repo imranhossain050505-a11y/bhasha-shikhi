@@ -194,12 +194,11 @@ cd android
 
 নতুন ভার্সন প্রকাশ করতে:
 
-```bash
-git tag v1.1.0
-git push origin v1.1.0
-```
+1. Repository-র **Releases** পেজে গিয়ে **Draft a new release** চাপুন।
+2. **Choose a tag**-এ নতুন ট্যাগ লিখুন, যেমন `v1.1.0`, তারপর **Create new tag on publish** বেছে নিন।
+3. শিরোনাম আর নোট লিখে **Publish release** চাপুন।
 
-Android workflow APK বানিয়ে ওই ট্যাগের নামে একটা GitHub Release-এ যোগ করে দেবে, আর commit থেকে রিলিজ নোটও বানিয়ে দেবে।
+এরপর কয়েক মিনিটের মধ্যে Android workflow APK বানিয়ে (versionName `1.1.0`) `bhasha-shikhi.apk` ফাইলটা ওই রিলিজে যোগ করে দেবে।
 
 ### ১৭. Google Play-এর জন্য সাইন করা
 
@@ -209,7 +208,7 @@ Android workflow APK বানিয়ে ওই ট্যাগের না�
    ```
 2. keystore-টা base64 করুন: `base64 -w0 release.jks`। Windows PowerShell-এ: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("release.jks"))`
 3. GitHub repository-তে **Settings → Secrets and variables → Actions**-এ গিয়ে এগুলো যোগ করুন: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` আর `KEY_PASSWORD`।
-4. একটা ট্যাগ push করুন। এবার workflow সাইন করা **release** APK বানাবে।
+4. একটা রিলিজ প্রকাশ করুন। এবার workflow সাইন করা **release** APK বানাবে।
 
 keystore বা এর পাসওয়ার্ড কখনো repository-তে commit করবেন না।
 

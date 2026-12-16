@@ -210,12 +210,11 @@ Two GitHub Actions workflows are included:
 
 To publish a new version:
 
-```bash
-git tag v1.1.0
-git push origin v1.1.0
-```
+1. Open the repository's **Releases** page and choose **Draft a new release**.
+2. Under **Choose a tag**, type a new tag such as `v1.1.0` and choose **Create new tag on publish**.
+3. Write the title and notes, then choose **Publish release**.
 
-The Android workflow builds the APK and attaches it to a GitHub Release named after the tag, with release notes generated from the commits.
+The Android workflow then builds the APK (with versionName `1.1.0`) and attaches `bhasha-shikhi.apk` to that release within a few minutes.
 
 ### 17. Signing a release for Google Play
 
@@ -225,7 +224,7 @@ The Android workflow builds the APK and attaches it to a GitHub Release named af
    ```
 2. Encode it: `base64 -w0 release.jks` (Windows PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("release.jks"))`).
 3. In the GitHub repository, open **Settings → Secrets and variables → Actions** and add `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`.
-4. Push a tag. The workflow now builds a signed **release** APK.
+4. Publish a release. The workflow now builds a signed **release** APK.
 
 Never commit the keystore or its passwords to the repository.
 

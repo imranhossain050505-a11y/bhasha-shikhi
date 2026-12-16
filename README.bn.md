@@ -47,7 +47,7 @@ Android Studio-তে **Build → Generate App Bundles or APKs → Generate APKs
 
 ### নিজে থেকে বিল্ড (GitHub Actions)
 
-- **Android APK** (`.github/workflows/android.yml`): প্রতিবার push করলে নিজে থেকে APK তৈরি হয়। ওই রানের *Artifacts* থেকে ডাউনলোড করা যায়। `v1.0.0`-এর মতো একটা ট্যাগ push করলে APK-টা GitHub Releases পেজেও যোগ হয়ে যায়।
+- **Android APK** (`.github/workflows/android.yml`): প্রতিবার push করলে নিজে থেকে APK তৈরি হয়। ওই রানের *Artifacts* থেকে ডাউনলোড করা যায়। Releases পেজে নতুন রিলিজ (যেমন `v1.0.0`) প্রকাশ করলে APK নিজে থেকেই সেই রিলিজে যোগ হয়ে যায়।
 - **ওয়েব অ্যাপ** (`.github/workflows/pages.yml`): ব্রাউজার ভার্সনটা GitHub Pages-এ তুলে দেয়। এটা চালু করতে একবার **Settings → Pages → Source: GitHub Actions** বেছে নিন।
 - **সাইন করা release APK:** repository-র Secrets-এ এগুলো যোগ করুন: `KEYSTORE_BASE64` (আপনার `.jks` ফাইল base64 করে), `KEYSTORE_PASSWORD`, `KEY_ALIAS` আর `KEY_PASSWORD`। এগুলো না দিলে debug APK তৈরি হবে।
 

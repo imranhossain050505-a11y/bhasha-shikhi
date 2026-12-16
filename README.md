@@ -47,7 +47,7 @@ In Android Studio choose **Build → Generate App Bundles or APKs → Generate A
 
 ### Automatic builds (GitHub Actions)
 
-- **Android APK** (`.github/workflows/android.yml`) builds an APK on every push; download it from the run's *Artifacts*. Push a tag such as `v1.0.0` and the APK is also attached to a GitHub Release.
+- **Android APK** (`.github/workflows/android.yml`) builds an APK on every push; download it from the run's *Artifacts*. When you publish a release (for example `v1.0.0`) on the Releases page, the APK is attached to it automatically.
 - **Web app** (`.github/workflows/pages.yml`) publishes the browser version to GitHub Pages. Enable it once in **Settings → Pages → Source: GitHub Actions**.
 - **Signed release APKs:** add the repository secrets `KEYSTORE_BASE64` (your `.jks` file as base64), `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`. Without them the workflow builds a debug APK.
 
